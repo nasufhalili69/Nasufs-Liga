@@ -21,3 +21,4 @@ dev-dist
 .claude-flow/harness-active-policy.json
 .claude/proven-config.json
 .claude/.proven-config-version
+.claude-flow/protector-mod/
